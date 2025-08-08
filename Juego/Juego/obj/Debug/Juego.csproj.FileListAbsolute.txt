@@ -1,0 +1,7 @@
+C:\Users\Saul\source\repos\Juego\Juego\bin\Debug\Juego.exe.config
+C:\Users\Saul\source\repos\Juego\Juego\bin\Debug\Juego.exe
+C:\Users\Saul\source\repos\Juego\Juego\bin\Debug\Juego.pdb
+C:\Users\Saul\source\repos\Juego\Juego\obj\Debug\Juego.csproj.AssemblyReference.cache
+C:\Users\Saul\source\repos\Juego\Juego\obj\Debug\Juego.csproj.CoreCompileInputs.cache
+C:\Users\Saul\source\repos\Juego\Juego\obj\Debug\Juego.exe
+C:\Users\Saul\source\repos\Juego\Juego\obj\Debug\Juego.pdb
